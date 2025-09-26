@@ -1,0 +1,607 @@
+/* css reset */
+ * {
+   margin: 0;
+   padding: 0;
+ }
+
+@font-face {
+  font-family: "WorkSans-SemiBold.woff2";
+  src: url("../Fonts/work-sans/WOFF2/WorkSans-SemiBold.woff2");
+}
+
+@font-face {
+  font-family: "WorkSans-Regular.woff2";
+  src: url("../Fonts/work-sans/WOFF2/WorkSans-Regular.woff2");
+}
+
+ /* Navigation Bar */
+ #navbar {
+   display: flex;
+   align-items: center;
+   position: sticky;
+   top: 0px;
+   left: 0px;
+   width: 1020px;
+   height: 150px;
+   padding-left: 45px;
+ }
+
+ /* Navigation Bar: Logo */
+  #logo {
+    margin: 0px 18px;
+    font-size: 25px;
+    color: #2a2a75;
+    position: relative;
+    right: 40px;
+    bottom: 26px;
+}
+
+#logo2 {
+    position: relative;
+    right: 93px;
+    color: red;
+    bottom: 33px;
+    font-weight: bold;
+    font-size: 39px;
+}
+
+ /* Navigation Bar: List Styling */ 
+ #navbar ul {
+   display: flex;
+   background-image: url('../img/bg1.jpg');
+   width: 1200px;
+   height: 150px;
+   padding-top: 80px;
+   justify-content: space;
+   gap: 60px;
+   font-family: Arial, sans-serif;
+ }
+
+ #navbar ul li {
+   list-style: none;
+ }
+
+ #navbar ul li a {
+   text-decoration: none;
+   color: #2a2a75;
+ }
+
+ /* right box for buttons */ 
+ .right {
+   position: absolute;
+   right: 10px;
+   top: 42px;
+   display: inline-block;
+   font-family: Arial, sans-serif;
+ }
+
+
+ .bin {
+   margin: 0px 9px;
+   padding: 4px 14px;
+   cursor: pointer;
+   color: #2a2a75;
+
+ }
+
+ .bin1 {
+   color: #ff3b5f;
+   box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.1);
+   cursor: pointer;
+ }
+
+ /* home section */ 
+ .Home {
+   display: inline-flex;
+   align-items: start;
+   justify-content: space;
+   gap: 25px;
+   height: 600px;
+   width: 910px;
+   background: url('../img/bg1.jpg');
+   margin-left: 156px;
+   margin-top: 40px;
+ }
+
+ .content {
+   padding-top: 124px;
+ }
+
+ .content h1 {
+   font-size: 3rem;
+   font-weight: 700;
+   margin-bottom: 20px;
+   color: #2a2a75;
+   font-family: "WorkSans-SemiBold.woff2";
+ }
+
+ .content h1 span {
+   color: #3f47cc;
+ }
+
+ .content p {
+   font-size: 14px;
+   color: #2a2a75;
+   margin-bottom: 30px;
+   line-height: 1.6;
+   font-family: "WorkSans-Regular.woff2";
+ }
+
+ .buttons {
+   display: flex;
+   gap: 15px;
+ }
+
+ .btn {
+   text-decoration: none;
+   padding: 12px 24px;
+   border-radius: 25px;
+   font-weight: bold;
+   transition: all 0.3s ease;
+ }
+
+ .btn.primary {
+   background-color: #ff5f7e;
+   color: #fff;
+   font-family: 'WorkSans-SemiBold.woff2';
+ }
+
+ .btn.secondary {
+   color: #2a2a75;
+   font-family: 'WorkSans-SemiBold.woff2';
+ }
+
+ .image img {
+   width: 500px;
+   height: 500px;
+   padding-left: 33%;
+   opacity: 0.47;
+ }
+
+ /*Portfolio section */ 
+ .Portfolio {
+   display: inline-flex;
+   align-items: start;
+   justify-content: start;
+   height: 400px;
+   width: 910px;
+   background-image: url('../img/bg1.jpg');
+   margin-left: 155px;
+ }
+
+ .Portfolio .box {
+   padding: 12px;
+   margin: 10px;
+   line-height: 24px;
+   box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.1);
+ }
+
+ .Portfolio .box img {
+   height: 20%;
+   display: block;
+ }
+
+ .Portfolio .box h2 {
+   padding-top: 30px;
+   color: #2a2a75;
+       font-family: 'WorkSans-SemiBold.woff2';
+ }
+
+ .Portfolio .box p {
+   margin-top: 20px;
+   color: #2a2a75;
+   font-family: "WorkSans-Regular.woff2";
+ }
+
+ .box-1 h1 {
+   line-height: 40px;
+   color: #2a2a75;
+   font-family: 'WorkSans-SemiBold.woff2';
+ }
+
+ .box-1 #button {
+   display: inline-flex;
+   padding: 9px 20px;
+   margin-top: 20px;
+   color: white;
+   background-color: #ff3b3b;
+   border-radius: 19px;
+   border: 2px solid #ff3b5f;
+   font-size: 12px;
+       font-family: 'WorkSans-SemiBold.woff2';
+ }
+
+ /* Aboutus section */ 
+ #Aboutus {
+   display: inline-flex;
+   background: url('../img/bg1.jpg');
+   width: 1040px;
+   height: 379px;
+   margin-left: 25px;
+
+ }
+
+ .img {
+   opacity: 0.5;
+ }
+
+ .center a {
+   padding: 4px;
+   margin: 19px 65px;
+   text-decoration: none;
+   color: #ff3b5f;
+ }
+
+ .center h1 {
+   padding-top: 10px;
+   padding-left: 60px;
+   margin: 10px;
+   color: #2a2a75;
+   font-family: "WorkSans-semiBold.woff2";
+ }
+
+ .center p {
+   margin: 20px 70px;
+   padding: 0px;
+   line-height: 22px;
+   color: #2a2a75;
+   font-family: "WorkSans-Regular.woff2";
+ }
+
+ .center .class {
+   display: flex;
+   gap: 14px;
+   padding-left: 55px;
+ }
+
+ .center .class span {
+   font-size: 29px;
+   color: #2a2a75;
+ }
+
+.center .class img{
+   margin-top:13px;
+   width: 10px;
+   height: 10px;  
+}
+
+ /* EN section */
+ .EN {
+   background: url('../img/bg1.jpg');
+   width: 910px;
+   height: 710px;
+   margin-left: 155px;
+ }
+
+ .EN h2 {
+   color: #2a2a75;
+   padding-top: 80px;
+   font-family: "WorkSans-semiBold.woff2";
+ }
+
+ .EN  a{
+   display: flex;
+   justify-content:center;
+   color: #ff3b5f;
+   font-size: 24px;
+   margin-top: 54px;
+   align-items: center;
+   align-content:center;  
+ }
+
+ .EN .class{
+   display: flex;
+   gap:8px;
+   justify-content: end;
+ }
+ 
+ .EN .class span {
+   font-size: 25px;
+   color: #2a2a75;
+ }
+ .EN .class img{
+   margin-top:10px;
+   width: 10px;
+   height: 10px;
+ }
+
+ .card {
+   display: block;
+ } 
+
+ #container {
+   display: grid;
+   grid-template-columns: repeat(3, 1fr);   
+   margin-top: 40px;
+   gap: 3px;
+ }
+
+ .overlay{
+   position: relative;
+   top: 0px;
+   left: 0px;
+   height: 200px;
+   width: 300px; 
+   color: #fff;
+   display: flex;
+   align-items: center;
+   justify-content:start;
+   text-align: start;
+   background-size: cover;
+   background-position: start;
+   overflow: hidden;
+   margin-bottom: 0px;
+ }
+
+ /*Blog section */
+ .Blog {
+   background: url('../img/bg1.jpg');
+   width: 913px;
+   margin-left: 153px;
+ }
+
+ .Blog h6 {
+   color: #ff3b5f;
+   padding-top: 40px;
+   font-size: 15px;
+   font-family: "WorkSans-semiBold.woff2";
+ }
+
+ .Blog h3 {
+   padding-top: 10px;
+   font-size: 34px;
+   color: #2a2a75;
+  font-family: "WorkSans-semiBold.woff2";
+ }
+
+ .Blog .class {
+   display: flex;
+   justify-content: end;
+   gap: 4px;
+ }
+
+ .Blog .class span {
+   font-size: 29px;
+   color: #2a2a75;
+ }
+
+ .Blog .class img {
+   margin-top:13.3px;
+   width: 10px;
+   height: 10px;
+ }
+
+ #Blog {
+   display: inline-flex;
+   gap: 20px;
+   padding-top: 50px;
+ }
+
+ #Blog .box-1 {
+   padding: 30px;
+   background-color: #ff3b5f;
+   opacity: 0.6;
+   color: white;
+   box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.1);
+ }
+
+ #Blog .box-1 h4 {
+   line-height: 30px;
+   font-family: "WorkSans-semiBold.woff2";
+ }
+
+ #Blog .box-1 p {
+   padding-top: 20px;
+   max-width: 200px;
+   line-height: 24px;
+   font-family: "WorkSans-Regular.woff2";
+ }
+
+ #Blog .box-1 a {
+   display: flex;
+   justify-content: end;
+   padding-top: 20px;
+   font-size: 30px;
+ }
+
+ #Blog .box {
+   padding: 30px;
+   margin-left: 35px;
+   box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.1);
+ }
+
+ #Blog .box h4 {
+   color: #2a2a75;
+   margin: 17px;
+   font-family: "WorkSans-semiBold.woff2";
+ }
+
+ #Blog .box b {
+   padding-left: 13px;
+   color: #00000091;
+   font-family: "WorkSans-semiBold.woff2";
+ }
+
+ #Blog .box p {
+   padding-top: 20px;
+   max-width: 200px;
+   line-height: 24px;
+   color: #2a2a75;
+   padding-left: 13px;
+   font-family: "WorkSans-Regular.woff2";
+ }
+
+ #Blog .box a {
+   display: flex;
+   justify-content: end;
+   padding-top: 20px;
+   font-size: 30px;
+   color: #ff3b5f;
+ }
+ 
+ /* Contactus section */
+ #Contactus {
+   display: flex;
+   background: url('../img/bg1.jpg');
+   width: 914px;
+   margin-left: 153px;
+   height: 470px;
+ }
+
+ .Contact-Container h4 {
+   color: #ff3b5f;
+   margin-top: 90px;
+   font-family: "WorkSans-semiBold.woff2";
+ }
+
+ .Contact-Container p {
+   font-size: 32px;
+   margin-top: 10px;
+   color: #2a2a75;
+   font-family: "WorkSans-semiBold.woff2";
+ }
+
+ .form-group {
+   display: flex;
+   gap: 21px;
+   margin-top: 29px;
+ }
+
+ .form-group input {
+   flex: 1;
+   padding: 15px;
+   border: 1px solid #000080;
+   border-radius: 6px;
+   font-size: 14px;
+   color: white;
+   background-color: #000080;
+   opacity: 0.1;
+ }
+
+ textarea {
+   border: 1px solid #000080;
+   border-radius: 6px;
+   font-size: 14px;
+   resize: none;
+   height: 70px;
+   width: 910px;
+   margin-top: 29px;
+   background-color: #000080;
+   color: white;
+   opacity: 0.1;
+ }
+
+ button {
+   display: block;
+   border: none;
+   padding: 14px 32px;
+   border-radius: 30px;
+   color: #fff;
+   font-size: 16px;
+   cursor: pointer;
+   display: block;
+   margin: auto;
+   background: #ff3b5f;
+   margin-top: 34px;
+      font-family: "WorkSans-semiBold.woff2";
+ }
+
+ /* Doob Use in Footer */
+ #Doob {
+   margin: 0;
+   padding: 0;
+   font-family: Arial, sans-serif;
+   margin-left: 155px;
+      font-family: "WorkSans-semiBold.woff2";
+ }
+
+ footer {
+   background: repeating-linear-gradient(to right,
+       #283593,
+       #283593 40px,
+       #303f9f 40px,
+       #303f9f 80px);
+   color: white;
+   text-align: center;
+   width: 911px;
+   height: 250px;
+   opacity: 0.9;
+   color: #fff;
+ }
+
+ footer h2 {
+   color: #ff5252;
+   font-size: 28px;
+   margin: 10px;
+   cursor: pointer;
+      font-family: "WorkSans-semiBold.woff2";
+ }
+
+ footer h4 {
+   padding-top: 29px;
+   font-weight: normal;
+   letter-spacing: 2px;
+   font-size: 14px;
+   cursor: pointer;
+ }
+
+ .footer-menu {
+   margin: 20px;
+ }
+
+ .footer-menu a {
+   color: white;
+   margin: 0 15px;
+   text-decoration: none;
+   font-weight: bold;
+   font-size: 14px;
+ }
+
+ .footer-menu a:hover {
+   color: #ff5252;
+ }
+
+ .social-icons {
+   display: inline-flex;
+   gap: 79px;
+   padding-top: 35px;
+   height: 100px;
+ }
+
+ .social-icons .icons img {
+   width: 30px;
+   height: 30px;
+ }
+
+ .social-icons a {
+   color: white;
+   font-size: 22px;
+   margin: 0 10px;
+   text-decoration: none;
+   transition: color 0.3s;
+ }
+
+ .social-icons a:hover {
+   color: #ff5252;
+ }
+
+ .copyright {
+   margin-top: 10px;
+   font-size: 13px;
+   color: #ccc;
+   cursor: pointer;
+ }
+ 
+.div-8{
+  width: 1200px;
+  background-color:#303f9f; 
+  opacity:0.9;
+} 
+
+
+body{
+  width: 1200px;
+  height: auto;
+  background: url('../img/template1whitebg.png')  no-repeat center center/cover;
+  
+}
